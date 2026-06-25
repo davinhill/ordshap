@@ -1,0 +1,18 @@
+# Core dependencies for running OrdShap.
+# Versions reflect the environment used for the paper; newer versions likely work too.
+numpy>=1.22
+scipy>=1.8
+scikit-learn>=1.1
+pandas>=1.4
+torch>=2.0
+shap>=0.44
+tqdm>=4.60
+
+# Optional: only needed to reproduce the baseline explainers / experiments
+# (LIME, LOCO, Integrated Gradients, DeepLift, BERT models).
+captum>=0.6
+transformers>=4.20
+
+# Optional: only needed to run the example/experiment notebooks.
+jupyter
+matplotlib

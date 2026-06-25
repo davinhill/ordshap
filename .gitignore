@@ -1,0 +1,19 @@
+*.pyc
+__pycache__/
+Files/
+*.pkl
+*.npy
+*.out
+*.err
+*.job
+wandb/
+DescEmb/
+.DS_Store
+.ipynb_checkpoints/
+.claude/
+*.egg-info/
+build/
+dist/
+
+# Not yet released (pending review)
+example.ipynb

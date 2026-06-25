@@ -1,0 +1,27 @@
+# Minimal, cross-platform conda environment for OrdShap.
+# Create with:   conda env create -f environment.yml
+# Then:          conda activate ordshap
+#
+# This is a loosely-pinned spec so it solves on Linux/macOS/Windows.
+# For the exact package versions used in the paper, see requirements.txt.
+name: ordshap
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy>=1.22
+  - scipy>=1.8
+  - scikit-learn>=1.1
+  - pandas>=1.4
+  - pytorch>=2.0
+  - tqdm
+  - jupyter
+  - matplotlib
+  - pip
+  - pip:
+      - shap>=0.44
+      # Optional: baseline explainers / experiment reproduction
+      - captum>=0.6
+      - transformers>=4.20
